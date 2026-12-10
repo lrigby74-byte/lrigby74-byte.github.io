@@ -23,9 +23,15 @@ h2{font-size:1.9rem;margin:3rem 0 1rem}h2 span{color:#facc15}
 .card h3{margin:.1rem 0 .4rem;font-size:1.25rem}.card p{color:#c7d2e8;margin:.4rem 0}
 .tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .card a{color:#7dd3fc;font-weight:800}.card img{width:100%;height:11rem;object-fit:cover;border-radius:.8rem;margin-bottom:.8rem}.card img.tall{height:15rem;object-fit:contain;background:#000}
-.social{display:flex;gap:.75rem;flex-wrap:wrap}
-.social a{display:inline-block;padding:.7rem 1.15rem;border-radius:999px;font-weight:800;text-decoration:none;color:#f4f7ff;background:linear-gradient(#0b1730,#0b1730) padding-box,linear-gradient(135deg,var(--c),transparent 75%) border-box;border:2px solid transparent;transition:transform .2s,box-shadow .2s}
+.social{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:.75rem}
+.social a{display:flex;align-items:center;gap:.7rem;min-height:4.6rem;padding:.8rem .9rem;border-radius:1rem;font-weight:800;text-decoration:none;color:#f4f7ff;background:linear-gradient(#0b1730,#0b1730) padding-box,linear-gradient(135deg,var(--c),transparent 75%) border-box;border:2px solid transparent;transition:transform .2s,box-shadow .2s}
 .social a:hover{transform:translateY(-3px);box-shadow:0 12px 32px #0009,0 0 20px var(--c)}
+.soc-ic{flex:0 0 2.4rem;width:2.4rem;height:2.4rem;display:grid;place-items:center;border-radius:.75rem;background:#ffffff12;color:var(--c)}
+.soc-ic svg{width:1.45rem;height:1.45rem;display:block}
+.soc-txt{min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.soc-txt small{color:#c7d2e8;font-weight:600;overflow-wrap:anywhere}
+.soc-arrow{margin-left:auto;color:var(--c);flex:none}
+@media(max-width:24rem){.social{gap:.55rem}.social a{gap:.5rem;padding:.65rem;font-size:.92rem}.soc-ic{flex-basis:2.1rem;width:2.1rem;height:2.1rem}.soc-arrow{display:none}}
 footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid #ffffff22;color:#93a4c4;font-size:.92rem;text-align:center}footer a{color:#7dd3fc}
 </style></head><body><main>
 <nav><a href="#apps">Apps</a><a href="#books">Books</a><a href="#shop">Shop</a><a href="journal/">Journey</a><a href="#social">Social</a><a href="mailto:info@luker-arts.co.uk">Contact</a></nav>
@@ -56,16 +62,16 @@ footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid #ffffff22;color
 </div>
 
 <h2 id="social">Follow <span>along</span></h2><div class="social">
-<a style="--c:#4ade80" href="https://www.instagram.com/ljrigby_author/">Instagram · @ljrigby_author →</a>
-<a style="--c:#fb923c" href="https://www.tiktok.com/@storycolour">TikTok · StoryColour →</a>
-<a style="--c:#f472b6" href="https://www.tiktok.com/@lukerartsstudio">TikTok · Studio →</a>
-<a style="--c:#60a5fa" href="https://www.tiktok.com/@ljrigby">TikTok · Author →</a>
-<a style="--c:#facc15" href="https://facebook.com/1602889595">Facebook →</a>
-<a style="--c:#2dd4bf" href="https://www.threads.com/@luker_arts_studio">Threads · Studio →</a>
-<a style="--c:#c084fc" href="https://www.threads.com/@vampireofvalhalla">Threads · Vampire of Valhalla →</a>
-<a style="--c:#4ade80" href="https://www.pinterest.co.uk/LukerArtsstudio/">Pinterest →</a>
-<a style="--c:#fb923c" href="https://www.youtube.com/@Luker-Arts-Studio">YouTube →</a>
-<a style="--c:#f472b6" href="https://lukerartsstudio.etsy.com">Etsy · LukerArtsStudio →</a>
+<a style="--c:#4ade80" href="https://www.instagram.com/ljrigby_author/"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="soc-txt"><strong>Instagram</strong><small>@ljrigby_author</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#fb923c" href="https://www.tiktok.com/@storycolour"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.8v3c-1.6 0-3-.5-4.1-1.3v6.3c0 3.4-2.4 5.7-5.6 5.7A5.5 5.5 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-3 .7-3 2.3 0 1.4 1.1 2.4 2.5 2.4 1.5 0 2.6-1.1 2.6-2.9V3h3Z"/></svg></span><span class="soc-txt"><strong>TikTok</strong><small>StoryColour</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#f472b6" href="https://www.tiktok.com/@lukerartsstudio"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.8v3c-1.6 0-3-.5-4.1-1.3v6.3c0 3.4-2.4 5.7-5.6 5.7A5.5 5.5 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-3 .7-3 2.3 0 1.4 1.1 2.4 2.5 2.4 1.5 0 2.6-1.1 2.6-2.9V3h3Z"/></svg></span><span class="soc-txt"><strong>TikTok</strong><small>Studio</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#60a5fa" href="https://www.tiktok.com/@ljrigby"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.8 3.6 4.1 3.8v3c-1.6 0-3-.5-4.1-1.3v6.3c0 3.4-2.4 5.7-5.6 5.7A5.5 5.5 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-3 .7-3 2.3 0 1.4 1.1 2.4 2.5 2.4 1.5 0 2.6-1.1 2.6-2.9V3h3Z"/></svg></span><span class="soc-txt"><strong>TikTok</strong><small>Author</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#facc15" href="https://facebook.com/1602889595"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.5V2.5H14c-2.8 0-4 2-4 4.2v1.8H7.5V12H10v9.5h4V12h2.7l.4-3.5H14Z"/></svg></span><span class="soc-txt"><strong>Facebook</strong><small>Profile</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#2dd4bf" href="https://www.threads.com/@luker_arts_studio"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21c5 0 9-4 9-9s-4-9-9-9-9 4-9 9c0 2.7 1.2 5.1 3.1 6.7"/><path d="M15.5 8.2c.9.8 1.4 2 1.4 3.3 0 2.4-1.7 4-3.9 4-1.9 0-3.2-1.3-3.2-3.1 0-2 1.6-3.4 3.7-3.4 1.4 0 2.5.6 3.2 1.7"/></svg></span><span class="soc-txt"><strong>Threads</strong><small>Studio</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#c084fc" href="https://www.threads.com/@vampireofvalhalla"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21c5 0 9-4 9-9s-4-9-9-9-9 4-9 9c0 2.7 1.2 5.1 3.1 6.7"/><path d="M15.5 8.2c.9.8 1.4 2 1.4 3.3 0 2.4-1.7 4-3.9 4-1.9 0-3.2-1.3-3.2-3.1 0-2 1.6-3.4 3.7-3.4 1.4 0 2.5.6 3.2 1.7"/></svg></span><span class="soc-txt"><strong>Threads</strong><small>Vampire of Valhalla</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#4ade80" href="https://www.pinterest.co.uk/LukerArtsstudio/"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 .1-2.9l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.3 0 .8-.5 2-.8 3.1-.2 1 .5 1.7 1.4 1.7 1.7 0 3-1.8 3-4.4 0-2.3-1.7-3.9-4-3.9a4.2 4.2 0 0 0-4.4 4.2c0 .8.3 1.7.7 2.2.1.1.1.2.1.3l-.3 1c0 .2-.1.2-.3.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A10 10 0 1 0 12 2Z"/></svg></span><span class="soc-txt"><strong>Pinterest</strong><small>LukerArtsstudio</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#fb923c" href="https://www.youtube.com/@Luker-Arts-Studio"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8 29 29 0 0 0-.4-3.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></span><span class="soc-txt"><strong>YouTube</strong><small>Luker-Arts Studio</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
+<a style="--c:#f472b6" href="https://lukerartsstudio.etsy.com"><span class="soc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v3.2H9.4v3.6h7.8V13H9.4v4.8H18V21H6V3Z"/></svg></span><span class="soc-txt"><strong>Etsy</strong><small>LukerArtsStudio</small></span><span class="soc-arrow" aria-hidden="true">→</span></a>
 </div>
 
 <footer><p>© Luker-Arts Studio Ltd · <a href="mailto:info@luker-arts.co.uk">info@luker-arts.co.uk</a></p>
