@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Top 100 Indy Book Chart &amp; Gold Book Awards | Luker-Arts Publishing</title>
-<meta name="description" content="The Top 100 Indy Book Chart by Luker-Arts Publishing: the reader-led chart and Gold Book Awards for independent authors. Founding registration is building two separate lists: 500 reader members and 100 author members. Reader membership is free and included with author membership. Every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews, with their FM reference under the badge.">
+<meta name="description" content="The Top 100 Indy Book Chart by Luker-Arts Publishing: a reader-led chart and Gold Book Awards for independent authors, with controlled admissions and a waitlist when author capacity is full. Founding registration is building separate lists of 500 readers and 100 authors; reader membership is free. Parents and guardians can register interest in the free Young Writers Gold Award Top 100.">
 <style>
 :root{--green:#123524;--green2:#1b4d33;--gold:#c9a227;--gold2:#e8c95a;--cream:#f7f1de;--ink:#1d241f;--muted:#5a665e}
 *{box-sizing:border-box}
@@ -13,7 +13,7 @@ a{color:var(--green2)}
 .top{background:var(--green);color:#fff;padding:16px 20px;display:flex;flex-direction:column;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;text-align:center}
 .brand{font-weight:bold;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;color:#fff;text-decoration:none;text-align:center}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;text-align:center}
-nav a{color:#f0e6c8;text-decoration:none;font-size:.95rem}
+nav a{color:#f0e6c8;text-decoration:none;font-size:.95rem;display:inline-block;padding:.65rem .35rem}
 nav a:hover{color:var(--gold2)}
 .hero{background:linear-gradient(160deg,var(--green) 0%,var(--green2) 70%);color:#fff;text-align:center;padding:64px 20px 56px}
 .badge{display:inline-block;border:2px solid var(--gold);color:var(--gold2);border-radius:999px;padding:6px 18px;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;margin-bottom:22px}
@@ -54,13 +54,16 @@ legend{font-weight:bold;color:var(--green);padding:0 8px}
 .book-fields h3{color:var(--green);margin:14px 0 0}
 input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid var(--gold2);outline-offset:2px}
 [hidden]{display:none!important}
-.check{display:flex;align-items:flex-start;gap:10px;font-weight:normal;line-height:1.45;margin:12px 0}
-.check input{width:auto;flex:0 0 auto;margin-top:5px}
+.check{display:flex;align-items:flex-start;gap:12px;font-weight:normal;line-height:1.45;margin:8px 0;padding:10px;border-radius:8px;cursor:pointer}
+.check input{width:1.35rem;height:1.35rem;flex:0 0 auto;margin-top:2px}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:10;background:#fff;color:var(--green);padding:12px 18px;border-radius:0 0 10px 10px;font-weight:bold}
+.skip-link:focus{top:0}
 @media(max-width:640px){.hero{padding:44px 18px 40px}main{padding:30px 16px 16px}.wait{padding:22px 18px}.rule{padding:22px 20px}fieldset{padding:8px 14px 16px}.cta{display:block;max-width:360px;margin:12px auto 0}}
 
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="top">
   <a class="brand" href="/">Luker-Arts Studio</a>
   <nav aria-label="Main navigation">
@@ -73,19 +76,19 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
   <div class="badge">Founding registration open · 500 readers · 100 authors</div>
   <h1>The Top 100 Indy Book Chart<br><span class="gold">&amp; the Gold Book Awards</span></h1>
   <p><strong>By Luker-Arts Publishing.</strong> The reader-led chart for independent authors: a weekly Top 100 and a Top 10 in every category, decided by reader-member reviews — never bought, never publisher-led.</p>
-  <p>Founding registration is building <strong>two separate founding lists: 500 reader members and 100 author members</strong>. The lists are counted separately, never combined. Every founding member receives the <strong>LAS-FM-Badge</strong>, displayed after their membership name on their member profile and reviews. <strong>Reader membership is free and included with author membership.</strong> Registering today takes no payment and locks in your place on your founding list.</p>
+  <p>Founding registration is building <strong>two separate founding lists: 500 reader members and 100 author members</strong>, counted separately and never combined. <strong>Reader membership is free and included with author membership.</strong> Registering today takes no payment and records your founding-registration place, subject to eligibility, verification and controlled admissions.</p>
   <a class="cta" href="#waitlist">Register as a founding author</a>
   <a class="cta alt" href="#waitlist">Register as a founding reader — free</a>
 </section>
 
-<main>
+<main id="main-content" tabindex="-1">
   <section aria-labelledby="about-chart">
     <h2 id="about-chart">About the chart</h2>
-    <p class="lead">The Top 100 Indy Book Chart publishes a weekly Top 100 and category Top 10 charts for independent books. Readers discover independent titles through genuine reader judgement; authors earn visibility through reader response. Chart position is earned. It is never for sale.</p>
+    <p class="lead">When the chart opens, the Top 100 Indy Book Chart will publish a weekly Top 100 and category Top 10 charts for independent books. Readers discover independent titles through genuine reader judgement; authors earn visibility through reader response. Chart position is earned. It is never for sale.</p>
     <p>It was created to help independent authors be discovered in a crowded, money-led market, with <strong>reader judgement — not advertising spend — deciding chart recognition</strong>.</p>
     <p>Created through L. J. Rigby’s own experience as a self-published independent author.</p>
     <p class="note"><strong>Director and Creator, L. J. Rigby</strong> · LASGOBA · Luker-Arts Studio Ltd</p>
-    <p>Founding registration builds <strong>500 reader members and 100 author members on two separate lists</strong>. The platform build begins at <strong>100 founding authors</strong>, regardless of the founding-reader count at that point; the founding-reader list remains <strong>500</strong>. The chart opens with <strong>100 books in place</strong> — a full chart from day one, judged by its founding readers. Every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews with their FM reference under the badge, recognising their place in the first membership.</p>
+    <p>The platform build begins at <strong>100 founding authors</strong>, regardless of the founding-reader count at that point, and the chart will open with <strong>100 books in place</strong>. See <a href="#waitlist-and-launch">Founding registration</a> for the separate founding lists and LAS-FM-Badge.</p>
   </section>
 
   <section aria-labelledby="listing-eligibility">
@@ -106,24 +109,27 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
         <p>Authors swap one listed title each quarter as new releases arrive. The swapped-out title leaves the chart and its platform reviews retire with it — every title earns its place from its own readers. A replacement title entered during an award year replaces the listed title and starts from zero for annual standing and history; it inherits no chart history, reviews or annual progress from the replaced title.</p>
       </div>
     </div>
+    <p class="note"><strong>Adult-book availability:</strong> an adult-chart book must be lawfully available to readers in at least one legitimate format before it can be reviewed, chart or enter an award final. A forthcoming adult book may be shown as “coming soon” on the author profile, but it cannot collect reviews or chart progress until readers can obtain it. The unpublished-work route applies only inside Young Writers under guardian consent and safeguarding rules.</p>
   </section>
 
   <section aria-labelledby="how-ranking-works">
     <h2 id="how-ranking-works">How ranking works</h2>
     <ul class="policy-list">
       <li>Chart ranking is determined by <strong>platform reader members only</strong>. Reader membership is <strong>free</strong>, and authors can review through the free reader membership included with author membership.</li>
-      <li>Every review is a star rating plus five questions scored from 1 to 10.</li>
+      <li>Every review is a star rating plus five questions scored from 1 to 10: <strong>Story; Characters or voice; Pacing and flow; Originality; and Recommendation</strong>.</li>
+      <li>A book needs at least <strong>five verified reader reviews</strong> before it can enter the overall Top 100 or a category Top 10.</li>
+      <li>Authors must never review their own book, must declare close personal, family, business or financial connections and not review where that connection could affect trust, must not enter reciprocal reviewing arrangements, and must not review a direct competitor in a category where they currently list a book.</li>
       <li>One review per book, per member. No exceptions.</li>
       <li>The simple review form includes a <strong>purchase/source verification declaration</strong>: the reader declares how they obtained the book, including a public free promotion where that applies, and records the format read or listened to. <strong>Every legitimate format counts equally</strong> — paperback, hardback, eBook, audiobook, large print, Braille and other accessible editions where available — with no different chart weight by format and no discrimination against blind, visually impaired or other readers.</li>
       <li>Reviewer forms are designed to be <strong>easy and accessible</strong>: plain language, large touch targets, clear labels, screen-reader and keyboard friendly, good contrast, minimal steps and progress saved where practical.</li>
       <li>A reader member’s name displays the <strong>number of books they have reviewed</strong>.</li>
       <li>Every review is genuine, anti-gaming checked and moderated. Trust is the product.</li>
-      <li>The chart updates <strong>weekly</strong>, recording each book’s position history and weeks charted.</li>
-      <li>Reader shelves organise books as <strong>Want to Read, Reading and Reviewed</strong>.</li>
-      <li>The weekly chart reveal takes place at a set time, showing <strong>climbers, new entries and weeks charted</strong>.</li>
-      <li>Discovery matching uses category, reader age range, format and reader preferences to create a <strong>short weekly list</strong> for each reader.</li>
+      <li>When open, the chart will update <strong>weekly</strong>, recording each book’s position history and weeks charted.</li>
+      <li>Reader shelves will organise books as <strong>Want to Read, Reading and Reviewed</strong>.</li>
+      <li>The weekly chart will be calculated from a locked snapshot and revealed every <strong>Friday at 7.00pm UK time</strong>, showing <strong>climbers, new entries and weeks charted</strong>. Reviews verified after the snapshot count towards the following week.</li>
+      <li>Discovery matching will use category, reader age range, format and reader preferences to create a <strong>short weekly list</strong> for each reader.</li>
     </ul>
-    <p class="note">The full scoring rules are set out in the membership terms issued at enrolment, before any payment is taken.</p>
+    <p class="note"><strong>Chart score = (total verified review points + 300) ÷ (verified reviews + 4).</strong> The full scoring rules are set out in the membership terms issued at enrolment, before any payment is taken.</p>
   </section>
 
   <section aria-labelledby="awards">
@@ -147,7 +153,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </div>
       <div class="card">
         <h3>Readers Choice Award</h3>
-        <p>The Readers Choice (Highly Recommended) Award is earned on reader scores alone — no Top 100 place required. Every listed author has an award within reach from their first reviews. Cover recognition uses the same approved deep-green and gold bordered serial strip, with larger stars and a small LASGOBA logo medallion — not a seal. Qualifying criteria are set out in the membership terms at enrolment.</p>
+        <p>The Readers Choice (Highly Recommended) Award is earned on reader scores alone — no Top 100 place required. A book qualifies when it has at least <strong>10 verified reader reviews</strong>, a confidence-adjusted chart score of at least <strong>85</strong>, an average star rating of at least <strong>4.5</strong>, and an average Recommendation score of at least <strong>8.5</strong>. Cover recognition uses the same approved deep-green and gold bordered serial strip, with larger stars and a small LASGOBA logo medallion — not a seal.</p>
       </div>
       <div class="card">
         <h3>Top 100 Reviewer Award</h3>
@@ -159,7 +165,17 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </div>
       <div class="card">
         <h3>Young Writers Gold Award Top 100</h3>
-        <p><strong>Child safeguarding is the priority regardless.</strong> Inside LASGOBA, the <strong>Young Writers Gold Award Top 100</strong> is <strong>completely free for under-18s</strong> — <strong>published books and unpublished stories and manuscripts are welcome</strong> — in age bands <strong>7–10, 11–13 and 14–17</strong>, with the <strong>same categories, badges, strips, certificates, finalists and earned showcase as adults</strong> — not a lesser ladder. A verified parent or legal guardian is the accountable account holder — one account per young writer — and must declare the young writer is real, in the stated age band, and the published book or unpublished work is their work with any AI assistance disclosed; unpublished work is made available to reader members to read and review in a controlled member-only reading room, only with guardian consent and under these safeguarding rules, with no public download and rights remaining with the young writer/guardian; for published books, guardian-consented sample/extract or reading-room access may be offered where appropriate, otherwise readers use buy/borrow links — free full-book access is never forced; eligibility is checked privately and re-checked before finalists, awards and showcase, and false declarations mean removal, revoked awards and a ban. The guardian consents separately to listing, reader access, reviews, publicity and showcase. Young writers use a pen name by default, with no school, location, personal contact details or direct messages shown, and comments and reviews are moderated before they appear, and consent can be withdrawn and the listing removed. Any earned showcase happens only with guardian publicity consent, with an anonymity option. The same originality, AI-disclosure and integrity rules apply under these juvenile safeguarding rules, and no paid spotlight is aimed at minors — recognition is earned, never bought.</p>
+        <p><strong>Child safeguarding is the priority regardless.</strong> Inside LASGOBA, the <strong>Young Writers Gold Award Top 100</strong> is <strong>completely free for under-18s</strong>, with the same categories, badges, strips, certificates, finalists and earned showcase as adults, mirrored within age bands — not a lesser ladder.</p>
+        <ul>
+          <li><strong>Who can enter:</strong> the minimum Young Writers entry age is <strong>7</strong>; there is <strong>no under-7 route at launch</strong>. Age bands are <strong>7–10, 11–13 and 14–17</strong>. Published books and unpublished stories and manuscripts are welcome.</li>
+          <li><strong>Guardian account:</strong> a verified parent or legal guardian is the accountable account holder — one account per young writer — and must declare the young writer is real, in the stated age band, and the work is theirs, with any AI or material adult help disclosed. Eligibility is checked privately and re-checked before finalists, awards and showcase; false declarations mean removal, revoked awards and a ban.</li>
+          <li><strong>Published and unpublished access:</strong> unpublished work is made available to reader members only in a controlled member-only reading room, only with guardian consent, with no public download and rights remaining with the young writer/guardian. For published books, guardian-consented sample/extract or reading-room access may be offered where appropriate; otherwise readers use buy/borrow links. Free full-book access is never forced.</li>
+          <li><strong>Judging:</strong> at launch, Young Writers work is reviewed and voted on only by <strong>verified adult reader members</strong>, with no direct contact with the young writer. Guardians receive finalist or award news before public reveal.</li>
+          <li><strong>Privacy and consent:</strong> the guardian consents separately to listing, reader access, reviews, publicity and showcase. Young writers use a pen name by default, with no school, location, personal contact details or direct messages shown. Comments and reviews are moderated before they appear, and consent can be withdrawn and the listing removed. Any earned showcase happens only with guardian publicity consent, with an anonymity option.</li>
+          <li><strong>Safeguarding gate:</strong> this page collects guardian interest only. Young Writers enrolment will not open until the named safeguarding lead or responsible role, safeguarding process, moderator training and checks, reporting timescales, escalation and referral route, record-keeping, published guardian safeguarding policy and independent safeguarding/legal review are in place.</li>
+          <li><strong>Submissions:</strong> unpublished entries will use published submission windows and age-band word limits in the enrolment terms; do not send a manuscript on this interest form.</li>
+          <li><strong>Integrity:</strong> the same originality, AI-disclosure and integrity rules apply under these juvenile safeguarding rules, and no paid spotlight is aimed at minors — recognition is earned, never bought.</li>
+        </ul>
       </div>
       <div class="card">
         <h3>Milestone awards</h3>
@@ -171,7 +187,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </div>
     </div>
     <p class="note"><strong>Award finalists:</strong> The Overall Winner of the Year has <strong>10 finalists</strong> announced before the final order is revealed, from whom Gold, Silver and Bronze and the winners’ showcase are awarded. The Monthly Best Book Cover Award has <strong>10 finalists each month</strong>, and each category has <strong>Top 10 finalists</strong>. Reader members vote the final placing among the finalists, and results and order stay secret until the reveal. Finalist voting means <strong>no favouritism, no faking and no founder involvement in the result</strong>.</p>
-    <p class="note"><strong>LAS-FM-Badge:</strong> every founding reader and founding author receives the LAS-FM-Badge configured on their member profile and displayed after their membership name on their profile and reviews as membership recognition — not on a book or cover. Their FM reference sits under the badge: <strong>LAS-FM-READ-000001</strong> format for founding readers and <strong>LAS-FM-AUTH-000001</strong> format for founding authors, with both references shown where both founding roles apply. It is separate from the earned Gold Book Awards recognition, carries no chart position and gives reviews no extra ranking weight.</p>
+    <p class="note"><strong>LAS-FM-Badge:</strong> founding membership recognition for the member profile and reviews, not an earned book award and never for a book cover. See <a href="#waitlist-and-launch">Founding registration</a> for the badge and FM reference details.</p>
   </section>
 
   <section aria-labelledby="membership">
@@ -184,14 +200,15 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </div>
       <div class="card">
         <h3>Premium — £14.99/month</h3>
-        <p>Everything in Standard, plus the <strong>StoryColour Publishing Studio app included</strong> — create, design and prepare your next book on your phone.</p>
+        <p>Everything in Standard, plus use of <strong>StoryColour Publishing Studio while your Premium membership remains active</strong>, through the planned Google Play Android app route and web/desktop studio route. If Premium stops or is cancelled, studio access provided through Premium locks again on both routes. If you use Publishing Studio to create a book, the book must carry the credit <strong>“Created with StoryColour Publishing Studio”</strong> on its copyright page and Top 100 listing. Tools that normally require SC tokens still require tokens unless a Premium token allowance is expressly stated at enrolment.</p>
       </div>
       <div class="card">
         <h3>Spotlight and sponsored space</h3>
         <p>Paid Spotlight and sponsored space are separate, optional and clearly labelled. They buy eyes — never chart position, never reviews.</p>
       </div>
     </div>
-    <p>Membership buys listing, profile and chart eligibility. It never buys position. Full membership terms, including Premium app access, are issued at enrolment before any payment is taken.</p>
+    <p>Membership buys listing, profile and chart eligibility. It never buys position. Full membership terms, including Premium Publishing Studio access, are issued at enrolment before any payment is taken.</p>
+    <p class="note"><strong>Controlled admissions:</strong> we reserve the right to close new author entries when capacity requires it and place new applicants on a waitlist until a space becomes available or author capacity is increased. Nobody is charged for a paid author place until a place is offered and accepted.</p>
   </section>
 
   <section class="rule" aria-labelledby="integrity">
@@ -206,20 +223,24 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
 
   <section aria-labelledby="waitlist-and-launch">
     <h2 id="waitlist-and-launch">Founding registration</h2>
-    <p>Founding registration is building <strong>two separate founding lists: 500 reader members and 100 author members</strong>. The counts are never combined: 499 readers and one author do not meet the founding threshold, and neither do 500 readers and 99 authors. An author’s automatic free reader membership does not consume one of the 500 founding-reader places, so the two founding lists remain independent. <strong>The platform build begins once 100 founding authors are registered</strong>, regardless of whether founding readers stand at 100 or the full 500; the founding-reader list remains 500. The chart opens with <strong>100 books in place</strong>. Every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews with their FM reference under the badge, recognising founding membership — not on a book or cover. The LAS-FM-Badge is distinct from earned Gold Book Awards recognition, carries no chart position and gives reviews no extra ranking weight. Registration reserves your place on the relevant founding list and brings you enrolment details as listing opens. No payment is taken at registration, and chart places and awards are earned from reader reviews — that is the whole point of the chart.</p>
+    <p>Founding registration is building <strong>two separate founding lists: 500 reader members and 100 author members</strong>. The counts are never combined: 499 readers and one author do not meet the founding threshold, and neither do 500 readers and 99 authors. An author’s automatic free reader membership does not consume one of the 500 founding-reader places, so the two founding lists remain independent. <strong>The platform build begins once 100 founding authors are registered</strong>, regardless of whether founding readers stand at 100 or the full 500; the founding-reader list remains 500. The chart will open with <strong>100 books in place</strong>.</p>
+    <p>Every founding member receives the <strong>LAS-FM-Badge</strong>, displayed after their membership name on their member profile and reviews, with their FM reference under the badge: <strong>LAS-FM-READ-000001</strong> format for founding readers and <strong>LAS-FM-AUTH-000001</strong> format for founding authors, with both references shown where both founding roles apply. It is membership recognition only — not on a book or cover — distinct from earned Gold Book Awards recognition, carries no chart position and gives reviews no extra ranking weight.</p>
+    <p>Registering today takes no payment and records your founding-registration place, subject to eligibility, verification and controlled admissions, and brings you enrolment details as listing opens. Chart places and awards are earned from reader reviews — that is the whole point of the chart.</p>
+    <p class="note"><strong>Controlled admissions:</strong> we reserve the right to close new author entries at any time to control capacity, including where demand rises faster than moderation, support, verification or chart-integrity capacity can safely handle. New applicants will be placed on a waitlist until a space becomes available or author capacity is increased. Admission may reopen in controlled cohorts. Nobody is charged for a paid author place until a place is offered and accepted, and a waitlist place gives no chart, review or award advantage. Closing new author entries does not remove existing members’ listings or chart history.</p>
   </section>
 
   <section class="wait" id="waitlist" aria-labelledby="join-waitlist">
     <h2 id="join-waitlist" style="margin-top:0">Register as a founding member</h2>
-    <p>Complete the form and submit it to open your email app with your founding registration ready to send to <strong>info@luker-arts.co.uk</strong>. Reader registration is free, author membership automatically includes free reader membership for reviewing without consuming one of the 500 founding-reader places, and every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews with their FM reference under the badge. Authors: add your founding books now, or register your name first and add titles at enrolment. Parents and legal guardians can register Young Writers interest below for a published book or unpublished stories/manuscript; Young Writers is completely free for under-18s and the guardian is the accountable account holder. This interest form does not collect manuscripts — submission and reader-access consent happen at enrolment.</p>
+    <p>Complete the form and submit it to open your email app with your registration ready to send to <strong>info@luker-arts.co.uk</strong>. Reader registration is free. Authors can add founding books now or confirm titles at enrolment. Parents and legal guardians can register Young Writers interest below; Young Writers is completely free, the guardian is the accountable account holder, and this interest form does not collect manuscripts.</p>
     <form id="wl">
       <label for="role">I am registering as</label>
       <select id="role" name="role">
         <option>An indie author (free reader membership included)</option>
         <option>A reader / reviewer (free membership)</option>
-        <option>Both author and reader</option>
+        <option>Author and founding reader — registering for both founding lists</option>
         <option>Parent/guardian — Young Writers interest (under-18, free)</option>
       </select>
+      <p class="help" id="role-help">Author membership includes free reader membership and does not use a founding-reader place. Choose both founding lists only if you are separately registering as a founding reader as well as a founding author.</p>
 
       <label for="name" id="name-label">Your name (and pen name, if different)</label>
       <input id="name" name="name" required autocomplete="name" placeholder="e.g. Jane Smith, writing as J. S. Smith">
@@ -227,7 +248,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       <div id="standard-fields">
       <fieldset aria-describedby="books-help">
         <legend>Your founding books (authors)</legend>
-        <p class="help" id="books-help">Register up to three founding books — one per category. Leave any unused book fields blank; titles can be confirmed at enrolment.</p>
+        <p class="help" id="books-help">Register up to three founding books — one per category. Leave any unused book fields blank; titles can be confirmed at enrolment. An adult book must be lawfully available before it can be reviewed or chart; a forthcoming book is “coming soon” profile-only until readers can obtain it.</p>
         
         <div class="book-fields">
           <h3>Founding book 1</h3>
@@ -259,9 +280,10 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </fieldset>
 
       <label for="membership-interest">Membership choice</label>
-      <select id="membership-interest" name="membership-interest">
+      <select id="membership-interest" name="membership-interest" required>
+        <option value="" selected>Select membership interest</option>
         <option>Standard — £6.99/month</option>
-        <option>Premium — £14.99/month, including StoryColour Publishing Studio</option>
+        <option>Premium — £14.99/month, including Publishing Studio while Premium is active</option>
         <option>Reader membership — free</option>
         <option>Decide at enrolment</option>
       </select>
@@ -269,7 +291,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
 
       <fieldset id="young-writers-fields" aria-describedby="young-writers-help" hidden>
         <legend>Young Writers interest — parent/guardian only</legend>
-        <p class="help" id="young-writers-help"><strong>Safeguarding:</strong> the parent or legal guardian is the accountable account holder. Young writers use a pen name by default. Do not send the child’s school, location or personal contact details, and do not send identity documents on this form. Guardian verification and separate consent for listing, reader access to unpublished work, reviews and publicity are completed at enrolment. Do not send a manuscript on this interest form. Young Writers is completely free, with no paid spotlight aimed at minors.</p>
+        <p class="help" id="young-writers-help"><strong>Safeguarding:</strong> this is guardian interest only; Young Writers enrolment is not open yet. The minimum entry age is 7 and there is no under-7 route at launch. The parent or legal guardian is the accountable account holder. Young writers use a pen name by default. Do not send the child’s school, location or personal contact details, and do not send identity documents or a manuscript on this form. Guardian verification and separate consent for listing, reader access to unpublished work, reviews and publicity are completed at enrolment, after the safeguarding process and independent safeguarding/legal review are in place. Young Writers is completely free, with no paid spotlight aimed at minors.</p>
 
         <label class="check" for="guardian-confirmation"><input id="guardian-confirmation" name="guardian-confirmation" type="checkbox" value="Confirmed"> <span>I confirm I am the young writer’s parent or legal guardian and understand that I am the accountable account holder.</span></label>
 
@@ -322,11 +344,11 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
     <h3>Do readers pay?</h3>
     <p>No. Reader membership is free, and author membership automatically includes free reader membership, through which authors can review. That included reader membership does not consume one of the 500 founding-reader places. Readers judge the chart; authors pay for listing and profile.</p>
     <h3>How many founding members are needed?</h3>
-    <p>Founding registration builds two separate lists: <strong>500 reader members and 100 author members</strong>. The lists are counted separately, never as one combined total. An author’s automatic free reader membership does not consume one of the 500 founding-reader places. The platform build begins at 100 founding authors, regardless of the founding-reader count at that point, and the founding-reader list remains 500. The chart opens with 100 books in place. Every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews as membership recognition — not on a book or cover. Their FM reference sits under the badge in LAS-FM-READ-000001 format for founding readers or LAS-FM-AUTH-000001 format for founding authors, with both references shown where both founding roles apply. It is separate from earned Gold Book Awards recognition, does not buy or imply chart position, and gives reviews no extra ranking weight.</p>
+    <p>Two separate lists: <strong>500 founding readers and 100 founding authors</strong>. The build begins at 100 founding authors regardless of the founding-reader count, and the chart will open with 100 books in place. See <a href="#waitlist-and-launch">Founding registration</a> for the LAS-FM-Badge, controlled admissions and waitlist rules.</p>
     <h3>Do I need to provide book details now?</h3>
-    <p>Registering your name secures your founding place. Add up to three founding books now, or confirm titles at enrolment.</p>
+    <p>Registering your name records your founding-registration place, subject to eligibility, verification and controlled admissions. Add up to three founding books now, or confirm titles at enrolment.</p>
     <h3>What if my book category is not listed?</h3>
-    <p>Select “Other” on the form and name the category in the notes field.</p>
+    <p>Select “Other” on the form and name the category in the notes field. “Other” is a holding category until the book is assigned or enough books justify a fair new category; it is not an uncontested award category.</p>
   </section>
 </main>
 
@@ -356,6 +378,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
     var guardian = isGuardian();
     standardFields.hidden = guardian;
     youngWritersFields.hidden = !guardian;
+    document.getElementById('membership-interest').required = !guardian;
     document.getElementById('guardian-confirmation').required = guardian;
     document.getElementById('young-writer-pen-name').required = guardian;
     document.getElementById('young-writer-age-band').required = guardian;
