@@ -53,6 +53,9 @@ legend{font-weight:bold;color:var(--green);padding:0 8px}
 .book-fields:first-of-type{border-top:0;margin-top:6px}
 .book-fields h3{color:var(--green);margin:14px 0 0}
 input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid var(--gold2);outline-offset:2px}
+[hidden]{display:none!important}
+.check{display:flex;align-items:flex-start;gap:10px;font-weight:normal;line-height:1.45;margin:12px 0}
+.check input{width:auto;flex:0 0 auto;margin-top:5px}
 @media(max-width:640px){.hero{padding:44px 18px 40px}main{padding:30px 16px 16px}.wait{padding:22px 18px}.rule{padding:22px 20px}fieldset{padding:8px 14px 16px}.cta{display:block;max-width:360px;margin:12px auto 0}}
 
 </style>
@@ -156,7 +159,7 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
       </div>
       <div class="card">
         <h3>Young Writers Gold Award Top 100</h3>
-        <p>Inside LASGOBA, the <strong>Young Writers Gold Award Top 100</strong> is <strong>completely free for under-18s</strong>, in age bands <strong>7–10, 11–13 and 14–17</strong>, with the <strong>same categories, badges, strips, certificates, finalists and earned showcase as adults</strong> — not a lesser ladder. A verified parent or legal guardian is the accountable account holder — one account per young writer — and must declare the young writer is real, in the stated age band, and the book is their work with any AI assistance disclosed; eligibility is checked privately and re-checked before finalists, awards and showcase, and false declarations mean removal, revoked awards and a ban. The guardian consents separately to listing, reviews and any publicity. Young writers use a pen name by default, with no school, location, personal contact details or direct messages shown, and comments and reviews are moderated before they appear, and consent can be withdrawn and the listing removed. Any earned showcase happens only with guardian publicity consent, with an anonymity option. The same originality, AI-disclosure and integrity rules apply under these juvenile safeguarding rules, and no paid spotlight is aimed at minors — recognition is earned, never bought.</p>
+        <p>Inside LASGOBA, the <strong>Young Writers Gold Award Top 100</strong> is <strong>completely free for under-18s</strong> — <strong>published books and unpublished stories and manuscripts are welcome</strong> — in age bands <strong>7–10, 11–13 and 14–17</strong>, with the <strong>same categories, badges, strips, certificates, finalists and earned showcase as adults</strong> — not a lesser ladder. A verified parent or legal guardian is the accountable account holder — one account per young writer — and must declare the young writer is real, in the stated age band, and the published book or unpublished work is their work with any AI assistance disclosed; unpublished work is made available to reader members to read and review in a controlled member-only reading room, only with guardian consent and under these safeguarding rules, with no public download and rights remaining with the young writer/guardian; eligibility is checked privately and re-checked before finalists, awards and showcase, and false declarations mean removal, revoked awards and a ban. The guardian consents separately to listing, reviews and any publicity. Young writers use a pen name by default, with no school, location, personal contact details or direct messages shown, and comments and reviews are moderated before they appear, and consent can be withdrawn and the listing removed. Any earned showcase happens only with guardian publicity consent, with an anonymity option. The same originality, AI-disclosure and integrity rules apply under these juvenile safeguarding rules, and no paid spotlight is aimed at minors — recognition is earned, never bought.</p>
       </div>
       <div class="card">
         <h3>Milestone awards</h3>
@@ -208,18 +211,20 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
 
   <section class="wait" id="waitlist" aria-labelledby="join-waitlist">
     <h2 id="join-waitlist" style="margin-top:0">Register as a founding member</h2>
-    <p>Complete the form and submit it to open your email app with your founding registration ready to send to <strong>info@luker-arts.co.uk</strong>. Reader registration is free, author membership automatically includes free reader membership for reviewing without consuming one of the 500 founding-reader places, and every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews with their FM reference under the badge. Authors: add your founding books now, or register your name first and add titles at enrolment.</p>
+    <p>Complete the form and submit it to open your email app with your founding registration ready to send to <strong>info@luker-arts.co.uk</strong>. Reader registration is free, author membership automatically includes free reader membership for reviewing without consuming one of the 500 founding-reader places, and every founding member receives the LAS-FM-Badge, displayed after their membership name on their member profile and reviews with their FM reference under the badge. Authors: add your founding books now, or register your name first and add titles at enrolment. Parents and legal guardians can register Young Writers interest below for a published book or unpublished stories/manuscript; Young Writers is completely free for under-18s and the guardian is the accountable account holder. This interest form does not collect manuscripts — submission and reader-access consent happen at enrolment.</p>
     <form id="wl">
       <label for="role">I am registering as</label>
       <select id="role" name="role">
         <option>An indie author (free reader membership included)</option>
         <option>A reader / reviewer (free membership)</option>
         <option>Both author and reader</option>
+        <option>Parent/guardian — Young Writers interest (under-18, free)</option>
       </select>
 
-      <label for="name">Your name (and pen name, if different)</label>
+      <label for="name" id="name-label">Your name (and pen name, if different)</label>
       <input id="name" name="name" required autocomplete="name" placeholder="e.g. Jane Smith, writing as J. S. Smith">
 
+      <div id="standard-fields">
       <fieldset aria-describedby="books-help">
         <legend>Your founding books (authors)</legend>
         <p class="help" id="books-help">Register up to three founding books — one per category. Leave any unused book fields blank; titles can be confirmed at enrolment.</p>
@@ -260,12 +265,55 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
         <option>Reader membership — free</option>
         <option>Decide at enrolment</option>
       </select>
+      </div>
 
-      <label for="note">Anything else? (optional)</label>
+      <fieldset id="young-writers-fields" aria-describedby="young-writers-help" hidden>
+        <legend>Young Writers interest — parent/guardian only</legend>
+        <p class="help" id="young-writers-help"><strong>Safeguarding:</strong> the parent or legal guardian is the accountable account holder. Young writers use a pen name by default. Do not send the child’s school, location or personal contact details, and do not send identity documents on this form. Guardian verification and separate consent for listing, reader access to unpublished work, reviews and publicity are completed at enrolment. Do not send a manuscript on this interest form. Young Writers is completely free, with no paid spotlight aimed at minors.</p>
+
+        <label class="check" for="guardian-confirmation"><input id="guardian-confirmation" name="guardian-confirmation" type="checkbox" value="Confirmed"> <span>I confirm I am the young writer’s parent or legal guardian and understand that I am the accountable account holder.</span></label>
+
+        <label for="young-writer-pen-name">Young writer pen name</label>
+        <input id="young-writer-pen-name" name="young-writer-pen-name" autocomplete="off" placeholder="Pen name only — the young writer’s real name is not required">
+        <p class="help">Use the pen name the young writer would be known by. Do not enter their real name unless you choose to share it at enrolment.</p>
+
+        <label for="young-writer-age-band">Young writer age band</label>
+        <select id="young-writer-age-band" name="young-writer-age-band">
+          <option value="">Select an age band</option>
+          <option>7–10</option>
+          <option>11–13</option>
+          <option>14–17</option>
+        </select>
+
+        <label for="young-writer-work-type">Work type</label>
+        <select id="young-writer-work-type" name="young-writer-work-type">
+          <option value="">Select published or unpublished</option>
+          <option>Published book</option>
+          <option>Unpublished story / manuscript / work</option>
+          <option>Not decided yet</option>
+        </select>
+        <p class="help">Published books and unpublished stories and manuscripts are welcome. Unpublished work is read by reader members only in a controlled member-only reading room, with guardian consent; do not send the manuscript on this interest form.</p>
+
+        <label for="young-writer-book-title">Work title (if any)</label>
+        <input id="young-writer-book-title" name="young-writer-book-title" autocomplete="off" placeholder="Optional — leave blank if there is no title yet">
+
+        <label for="young-writer-book-category">Work category (if any)</label>
+        <select id="young-writer-book-category" name="young-writer-book-category"><option value="">Select a category</option><option>Children's (by age range)</option><option>Fantasy / Dark Fantasy</option><option>Science Fiction</option><option>Romance</option><option>Mystery / Thriller / Crime</option><option>Horror</option><option>Historical Fiction</option><option>Poetry</option><option>Non-fiction</option><option>Colouring / Activity Books</option><option>Other</option></select>
+
+        <fieldset aria-describedby="consent-interest-help">
+          <legend>Consent interests</legend>
+          <p class="help" id="consent-interest-help">Tick each area you are interested in being contacted about. These are expressions of interest only; separate guardian consent is completed at enrolment.</p>
+          <label class="check" for="consent-listing"><input id="consent-listing" name="consent-listing" type="checkbox" value="Interested"> <span>Listing the young writer’s published book or unpublished work, including reader-member reading-room access where consented</span></label>
+          <label class="check" for="consent-reviews"><input id="consent-reviews" name="consent-reviews" type="checkbox" value="Interested"> <span>Reader reviews of the young writer’s work</span></label>
+          <label class="check" for="consent-publicity"><input id="consent-publicity" name="consent-publicity" type="checkbox" value="Interested"> <span>Publicity or earned showcase contact</span></label>
+        </fieldset>
+      </fieldset>
+
+      <label for="note" id="note-label">Anything else? (optional)</label>
       <textarea id="note" name="note" rows="3" placeholder="Tell us anything relevant to your founding registration"></textarea>
 
-      <button type="submit">Send my founding registration</button>
-      <p class="small">Prefer to write it yourself? Email <a href="mailto:info@luker-arts.co.uk?subject=Top%20100%20Indy%20Book%20Chart%20founding%20registration">info@luker-arts.co.uk</a> with the subject “Top 100 Indy Book Chart founding registration”. Your email is used only for founding registration and chart news.</p>
+      <button type="submit" id="submit-button">Send my founding registration</button>
+      <p class="small">Prefer to write it yourself? Email <a href="mailto:info@luker-arts.co.uk?subject=Top%20100%20Indy%20Book%20Chart%20founding%20registration">info@luker-arts.co.uk</a> with the subject “Top 100 Indy Book Chart founding registration”. Parents/guardians registering Young Writers interest should use the subject “Top 100 Young Writers guardian interest” and must not send a child’s school, location, personal contact details or identity documents. Your email is used only for founding registration, Young Writers interest and chart news.</p>
     </form>
   </section>
 
@@ -288,36 +336,99 @@ input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:3px solid v
 </footer>
 
 <script>
-document.getElementById('wl').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var value = function(id) { return document.getElementById(id).value.trim(); };
-  var lines = [
-    'Top 100 Indy Book Chart — founding registration',
-    '',
-    'Registering as: ' + value('role'),
-    'Name / pen name: ' + value('name'),
-    '',
-    'Founding books:'
-  ];
+(function() {
+  var form = document.getElementById('wl');
+  var role = document.getElementById('role');
+  var standardFields = document.getElementById('standard-fields');
+  var youngWritersFields = document.getElementById('young-writers-fields');
+  var nameLabel = document.getElementById('name-label');
+  var nameInput = document.getElementById('name');
+  var noteLabel = document.getElementById('note-label');
+  var noteInput = document.getElementById('note');
+  var submitButton = document.getElementById('submit-button');
+  var guardianRole = 'Parent/guardian — Young Writers interest (under-18, free)';
 
-  for (var i = 1; i <= 3; i++) {
-    lines.push(
-      'Book ' + i + ' title: ' + (value('book' + i + '-title') || '(not provided)'),
-      'Book ' + i + ' category: ' + (value('book' + i + '-category') || '(not provided)'),
-      'Book ' + i + ' buy link: ' + (value('book' + i + '-link') || '(not provided)')
-    );
+  function isGuardian() {
+    return role.value === guardianRole;
   }
 
-  lines.push(
-    '',
-    'Membership choice: ' + value('membership-interest'),
-    'Notes: ' + (value('note') || '(none)')
-  );
+  function updateForm() {
+    var guardian = isGuardian();
+    standardFields.hidden = guardian;
+    youngWritersFields.hidden = !guardian;
+    document.getElementById('guardian-confirmation').required = guardian;
+    document.getElementById('young-writer-pen-name').required = guardian;
+    document.getElementById('young-writer-age-band').required = guardian;
+    document.getElementById('young-writer-work-type').required = guardian;
+    nameLabel.textContent = guardian ? 'Parent/guardian name' : 'Your name (and pen name, if different)';
+    nameInput.placeholder = guardian ? 'Your full name as the accountable parent/guardian' : 'e.g. Jane Smith, writing as J. S. Smith';
+    noteLabel.textContent = guardian ? 'Anything else? (optional — no child personal details)' : 'Anything else? (optional)';
+    noteInput.placeholder = guardian ? 'Anything relevant to your Young Writers interest. Do not include school, location or contact details for the child.' : 'Tell us anything relevant to your founding registration';
+    submitButton.textContent = guardian ? 'Send my Young Writers interest' : 'Send my founding registration';
+  }
 
-  window.location.href = 'mailto:info@luker-arts.co.uk?subject=' +
-    encodeURIComponent('Top 100 Indy Book Chart founding registration') +
-    '&body=' + encodeURIComponent(lines.join('\n'));
-});
+  role.addEventListener('change', updateForm);
+  updateForm();
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var value = function(id) { return document.getElementById(id).value.trim(); };
+    var checked = function(id) { return document.getElementById(id).checked ? 'Yes' : 'No'; };
+    var lines;
+    var subject;
+
+    if (isGuardian()) {
+      subject = 'Top 100 Young Writers guardian interest';
+      lines = [
+        'Top 100 Young Writers — parent/guardian interest',
+        '',
+        'Registering as: ' + value('role'),
+        'Parent/guardian name: ' + value('name'),
+        'Parent/legal guardian confirmation: ' + checked('guardian-confirmation'),
+        'Young writer pen name: ' + value('young-writer-pen-name'),
+        'Young writer age band: ' + value('young-writer-age-band'),
+        'Work type: ' + value('young-writer-work-type'),
+        'Work title: ' + (value('young-writer-book-title') || '(not provided)'),
+        'Work category: ' + (value('young-writer-book-category') || '(not provided)'),
+        '',
+        'Consent interests (separate guardian consent completed at enrolment):',
+        'Listing: ' + checked('consent-listing'),
+        'Reviews: ' + checked('consent-reviews'),
+        'Publicity/showcase contact: ' + checked('consent-publicity'),
+        '',
+        'Notes: ' + (value('note') || '(none)')
+      ];
+    } else {
+      subject = 'Top 100 Indy Book Chart founding registration';
+      lines = [
+        'Top 100 Indy Book Chart — founding registration',
+        '',
+        'Registering as: ' + value('role'),
+        'Name / pen name: ' + value('name'),
+        '',
+        'Founding books:'
+      ];
+
+      for (var i = 1; i <= 3; i++) {
+        lines.push(
+          'Book ' + i + ' title: ' + (value('book' + i + '-title') || '(not provided)'),
+          'Book ' + i + ' category: ' + (value('book' + i + '-category') || '(not provided)'),
+          'Book ' + i + ' buy link: ' + (value('book' + i + '-link') || '(not provided)')
+        );
+      }
+
+      lines.push(
+        '',
+        'Membership choice: ' + value('membership-interest'),
+        'Notes: ' + (value('note') || '(none)')
+      );
+    }
+
+    window.location.href = 'mailto:info@luker-arts.co.uk?subject=' +
+      encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(lines.join('\n'));
+  });
+})();
 </script>
 </body>
 </html>
